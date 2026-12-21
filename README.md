@@ -30,7 +30,7 @@
 
 ## Quick Start
 
-```bash
+```bash     
 ./install.sh
 sudo uv run ebpf-tracer
 ```
