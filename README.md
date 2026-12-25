@@ -70,7 +70,7 @@ sudo uv run ebpf-tracer -o events.jsonl        # write events to file while stre
          
 This project includes step-by-step learning materials covering security theory, architecture, and implementation.    
         
-| Module | Topic |    
+| Module | Topic |         
 |--------|-------|
 | [00 - Overview](learn/00-OVERVIEW.md) | Prerequisites and quick start |
 | [01 - Concepts](learn/01-CONCEPTS.md) | eBPF theory and security observability |
