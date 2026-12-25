@@ -67,7 +67,7 @@ sudo uv run ebpf-tracer -o events.jsonl        # write events to file while stre
 | D010 | Suspicious Mount | HIGH | T1611 | mount syscall |
 
 ## Learn
-
+     
 This project includes step-by-step learning materials covering security theory, architecture, and implementation.    
         
 | Module | Topic |
